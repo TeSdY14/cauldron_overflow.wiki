@@ -1,4 +1,4 @@
-**(Source) [TUTORIEL CRÉE ET PRÉSENTÉ PAR Ryan Weaver](https://symfonycasts.com/screencast/symfony) (Source)** 
+**Source => [TUTORIEL CRÉE ET PRÉSENTÉ PAR Ryan Weaver](https://symfonycasts.com/screencast/symfony)** 
 Welcome to the cauldron_overflow wiki!
 <h3>What we'll be learning</h3>
 
