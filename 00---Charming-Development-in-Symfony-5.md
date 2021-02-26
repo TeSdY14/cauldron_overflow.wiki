@@ -1,6 +1,6 @@
 **(Source) [TUTORIEL CRÉE ET PRÉSENTÉ PAR Ryan Weaver](https://symfonycasts.com/screencast/symfony) (Source)** 
 Welcome to the cauldron_overflow wiki!
-<h3>What you'll be learning</h3>
+<h3>What we'll be learning</h3>
 
     
 <div class="text-overview markdown-content"><p>Symfony 5 is here! And you are going to <em>love</em> it! It builds on the revolutionary progress of Symfony 4 but with tons of new features and a more streamlined experience so you can get your work done fast and enjoy the process!</p>
